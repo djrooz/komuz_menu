@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f0e7d2">
+  <title>Комуз — Меню</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Nunito:wght@400;600&family=Oswald:wght@400;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <header id="site-header">
+    <div class="header-top">
+      <div class="logo">
+        <img class="logo-img" src="logo.png" alt="Komuz" onerror="this.setAttribute('data-error','1')">
+        <span class="logo-text-fallback">KOMUZ</span>
+      </div>
+      <div class="lang-switcher">
+        <button class="lang-btn" data-lang="ky">KY</button>
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+    </div>
+    <nav id="category-nav" aria-label="Категории меню">
+      <!-- pills injected by JS -->
+    </nav>
+    <div class="search-bar">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input id="search-input" type="search" placeholder="Поиск по меню..." autocomplete="off" spellcheck="false">
+    </div>
+  </header>
+
+  <main id="menu-main">
+    <!-- category sections injected by JS -->
+  </main>
+
+  <div id="no-results" hidden>
+    <div class="no-results-icon">◆</div>
+    <p data-ru="Ничего не найдено" data-ky="Эч нерсе табылган жок" data-en="Nothing found">Ничего не найдено</p>
+  </div>
+
+  <footer id="site-footer">
+    <div class="footer-ornament">◆ ◇ ◆</div>
+    <p class="footer-name">Комуз</p>
+    <p class="footer-tagline">Приятного аппетита · Аш болсун · Bon appétit</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

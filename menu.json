@@ -1,0 +1,1771 @@
+{
+  "restaurant": "Комуз",
+  "total_items": 172,
+  "categories": [
+    {
+      "name_ky": "Эртең мененки тамактар",
+      "name_ru": "Завтраки",
+      "name_en": "Breakfasts",
+      "items": [
+        {
+          "name_ky": "Кыргызча эртең мененки тамак",
+          "name_ru": "Киргизский завтрак",
+          "name_en": "Kyrgyz breakfast",
+          "weight": "350 гр",
+          "price": 421,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Англисче эртең мененки тамак",
+          "name_ru": "Английский завтрак",
+          "name_en": "English breakfast",
+          "weight": "350 гр",
+          "price": 388,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Быштак менен куймак",
+          "name_ru": "Блинчики с творогом",
+          "name_en": "Pancakes with cottage cheese",
+          "weight": "3 шт",
+          "price": 192,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Каймак менен куймак",
+          "name_ru": "Блинчики со сметаной",
+          "name_en": "Pancakes with sour cream",
+          "weight": "3 шт",
+          "price": 162,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Эт кошулган куймак",
+          "name_ru": "Блинчики с мясом",
+          "name_en": "Pancakes with meat",
+          "weight": "3 шт",
+          "price": 237,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Куруч менен ботко",
+          "name_ru": "Каша рисовая",
+          "name_en": "Rice porridge",
+          "weight": "250 гр",
+          "price": 192,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сулу акшак менен ботко",
+          "name_ru": "Каша овсяная",
+          "name_en": "Oatmeal",
+          "weight": "250 гр",
+          "price": 194,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Куурулган жумуртка",
+          "name_ru": "Яичница глазунья",
+          "name_en": "Fried eggs (sunny side up)",
+          "weight": "3 шт",
+          "price": 173,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сыр кошулган омлет",
+          "name_ru": "Омлет с сыром",
+          "name_en": "Omelet with cheese",
+          "weight": "250 гр",
+          "price": 270,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Жашылчалар кошулган омлет",
+          "name_ru": "Омлет с овощами",
+          "name_en": "Omelet with vegetables",
+          "weight": "250 гр",
+          "price": 238,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сосиска менен жумуртка",
+          "name_ru": "Яичница с сосисками",
+          "name_en": "Fried eggs with sausages",
+          "weight": "250 гр",
+          "price": 238,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "Нан токочтор",
+      "name_ru": "Выпечки",
+      "name_en": "Bakeries",
+      "items": [
+        {
+          "name_ky": "Боорсок каймак менен",
+          "name_ru": "Боорсок со сметаной",
+          "name_en": "Boorsok with sour cream",
+          "weight": "250 гр",
+          "price": 160,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Боорсок каймак менен",
+          "name_ru": "Боорсок со сметаной",
+          "name_en": "Boorsok with sour cream",
+          "weight": "1 кг",
+          "price": 390,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Калама каймак менен",
+          "name_ru": "Калама со сметаной",
+          "name_en": "Kalama with sour cream",
+          "weight": "1 шт",
+          "price": 80,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Каттама каймак менен",
+          "name_ru": "Каттама со сметаной",
+          "name_en": "Kattama with sour cream",
+          "weight": "150 гр",
+          "price": 216,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Чак-чак",
+          "name_ru": "Чак-чак",
+          "name_en": "Chak-chak",
+          "weight": "150 гр",
+          "price": 195,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Токоч",
+          "name_ru": "Хлеб",
+          "name_en": "Bread",
+          "weight": "1 шт",
+          "price": 40,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Нан сет №1",
+          "name_ru": "Хлебный сет №1",
+          "name_en": "Bread set №1",
+          "weight": "350 гр",
+          "price": 580,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Кошумчалар к выпечке",
+      "name_ru": "К выпечке",
+      "name_en": "Toppings",
+      "items": [
+        {
+          "name_ky": "Коютулган сут",
+          "name_ru": "Сгущёнка",
+          "name_en": "Condensed milk",
+          "weight": null,
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Каймак",
+          "name_ru": "Сметана",
+          "name_en": "Sour cream",
+          "weight": null,
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сары май",
+          "name_ru": "Топлёное масло",
+          "name_en": "Butter",
+          "weight": null,
+          "price": 110,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Бал",
+          "name_ru": "Мёд",
+          "name_en": "Honey",
+          "weight": null,
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сузмө",
+          "name_ru": "Сузьмо",
+          "name_en": "Suzmo",
+          "weight": null,
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "Татымдар",
+      "name_ru": "Закуски",
+      "name_en": "Appetizers",
+      "items": [
+        {
+          "name_ky": "Эт кесимдери",
+          "name_ru": "Мясная нарезка",
+          "name_en": "Meat platter",
+          "weight": "450 гр",
+          "price": 1100,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Кавказ татымы",
+          "name_ru": "Кавказская закуска",
+          "name_en": "Caucasian appetizer",
+          "weight": "300 гр",
+          "price": 350,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Казы",
+          "name_ru": "Казы",
+          "name_en": "Kazy",
+          "weight": "100 гр",
+          "price": 180,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "САЛАТТАР",
+      "name_ru": "САЛАТЫ",
+      "name_en": "SALADS",
+      "items": [
+        {
+          "name_ky": "Автордук салат «KOMUZ»",
+          "name_ru": "Авторский салат «KOMUZ»",
+          "name_en": "Signature salad “KOMUZ”",
+          "weight": "300 гр",
+          "price": 465,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Грек салаты",
+          "name_ru": "Греческий салат",
+          "name_en": "Greek salad",
+          "weight": "300 гр",
+          "price": 350,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Орландо салаты",
+          "name_ru": "Орландо",
+          "name_en": "Orlando salad",
+          "weight": "300 гр",
+          "price": 380,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Салаттар",
+      "name_ru": "Салаты",
+      "name_en": "Salads",
+      "items": [
+        {
+          "name_ky": "Кычкыл-таттуу баклажан",
+          "name_ru": "Баклажаны в кисло-сладком соусе",
+          "name_en": "Eggplant in sweet & sour sauce",
+          "weight": "300 гр",
+          "price": 420,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кытай салаты",
+          "name_ru": "Китайский салат",
+          "name_en": "Chinese salad",
+          "weight": "300 гр",
+          "price": 380,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Капрезе салаты",
+          "name_ru": "Капрезе",
+          "name_en": "Caprese salad",
+          "weight": "300 гр",
+          "price": 420,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Жемиш салаты",
+          "name_ru": "Фруктовый салат",
+          "name_en": "Fruit salad",
+          "weight": "300 гр",
+          "price": 330,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Цезарь тоок эти менен",
+          "name_ru": "Цезарь с курицей",
+          "name_en": "Caesar salad with chicken",
+          "weight": "300 гр",
+          "price": 400,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кызыл баркыт",
+          "name_ru": "Красный бархат",
+          "name_en": "Red Velvet",
+          "weight": "300 гр",
+          "price": 350,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Витамин салаты",
+          "name_ru": "Витаминка",
+          "name_en": "Vitamin salad",
+          "weight": "220 гр",
+          "price": 240,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "«Жашыл» салаты",
+          "name_ru": "Салат «Зелёный»",
+          "name_en": "Green salad",
+          "weight": "280 гр",
+          "price": 335,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Семга менен авокадо салаты",
+          "name_ru": "Салат с сёмгой и авокадо",
+          "name_en": "Salmon & avocado salad",
+          "weight": "300 гр",
+          "price": 440,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Өрдөк салаты пашот менен",
+          "name_ru": "Салат с уткой и яйцом пашот",
+          "name_en": "Duck salad with poached egg",
+          "weight": "300 гр",
+          "price": 410,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Шпинат менен салат",
+          "name_ru": "Салат со шпинатом",
+          "name_en": "Spinach salad",
+          "weight": "300 гр",
+          "price": 345,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Айымдын кыялы",
+          "name_ru": "Дамский каприз",
+          "name_en": "Ladies' delight salad",
+          "weight": "320 гр",
+          "price": 368,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "“Уя” салаты",
+          "name_ru": "Салат “Гнездо”",
+          "name_en": "“The Nest” salad",
+          "weight": "300 гр",
+          "price": 310,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тайча салаты",
+          "name_ru": "Тайский салат",
+          "name_en": "Thai salad",
+          "weight": "300 гр",
+          "price": 420,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Элет салаты",
+          "name_ru": "Элет салат",
+          "name_en": "Elet salad",
+          "weight": "300 гр",
+          "price": 300,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Оливье салаты",
+          "name_ru": "Оливье",
+          "name_en": "Olivier salad",
+          "weight": "300 гр",
+          "price": 300,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Аристократ салаты",
+          "name_ru": "Аристократ",
+          "name_en": "Aristocrat salad",
+          "weight": "300 гр",
+          "price": 390,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Мырза кыялы",
+          "name_ru": "Мужской каприз",
+          "name_en": "Men's salad",
+          "weight": "300 гр",
+          "price": 345,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "Биринчти тамактар",
+      "name_ru": "Первые блюда",
+      "name_en": "First soups",
+      "items": [
+        {
+          "name_ky": "Шорпо уй эти менен",
+          "name_ru": "Шорпо из говядины",
+          "name_en": "Shorpo (meat soup)",
+          "weight": "350 гр",
+          "price": 310,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Курут шорпо",
+          "name_ru": "Курут шорпо",
+          "name_en": "Kurut shorpo",
+          "weight": "300 гр",
+          "price": 330,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Пельмен шорпо",
+          "name_ru": "Пельмени в бульоне",
+          "name_en": "Dumplings in broth",
+          "weight": "300 гр",
+          "price": 290,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тоок шорпо",
+          "name_ru": "Куриный суп",
+          "name_en": "Chicken soup",
+          "weight": "350 гр",
+          "price": 280,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "",
+      "name_ru": "Прочее",
+      "name_en": "",
+      "items": [
+        {
+          "name_ky": "Ак серке",
+          "name_ru": "Ак серке (бульон с сузмо)",
+          "name_en": "Ak serke (cold yogurt soup)",
+          "weight": "250 гр",
+          "price": 220,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кыйма кесме",
+          "name_ru": "Кыйма кесме (суп с тефтели и лапшой)",
+          "name_en": "Kyima kesme (noodle soup with meatballs)",
+          "weight": "400 гр",
+          "price": 300,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Мампар",
+          "name_ru": "Мампар",
+          "name_en": "Mampar",
+          "weight": "300 гр",
+          "price": 260,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Шорпо фрикаделькалар менен",
+          "name_ru": "Суп с фрикадельками",
+          "name_en": "Soup with meatballs",
+          "weight": "350 гр",
+          "price": 290,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Алтын Уя",
+          "name_ru": "Алтын Уя (шорпо с оромо)",
+          "name_en": "Altyn Uya soup",
+          "weight": "320 гр",
+          "price": 300,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Гульчатай шорпосы",
+          "name_ru": "Гульчатай суп",
+          "name_en": "Gulchatay soup",
+          "weight": "300 гр",
+          "price": 320,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Бифштекс жумуртка м-н",
+          "name_ru": "Бифштекс с яйцом",
+          "name_en": "Beefsteak with egg",
+          "weight": "400 гр",
+          "price": 430,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Бифштекс сыр менен",
+          "name_ru": "Бифштекс с сыром",
+          "name_en": "Beefsteak with cheese",
+          "weight": "400 гр",
+          "price": 460,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Киевче котлети",
+          "name_ru": "Котлеты по-Киевски",
+          "name_en": "Chicken Kiev",
+          "weight": "370 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Пюре кошулган гречка котлеттери",
+          "name_ru": "Гречневые котлеты с пюре",
+          "name_en": "Buckwheat Cutlets with Mashed Potatoes",
+          "weight": "400 гр",
+          "price": 360,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Дапанджи (5 адамга)",
+          "name_ru": "Дапанджи на 5 персон",
+          "name_en": "Dapanji (for 5 persons)",
+          "weight": null,
+          "price": 1730,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Казан Кебаб (4 адамга)",
+          "name_ru": "Казан Кебаб на 4 пер.",
+          "name_en": "Kazan Kebab (for 4 persons)",
+          "weight": "1 кг",
+          "price": 3250,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Ханга шишкебек",
+          "name_ru": "Люля Кебаб Ханский",
+          "name_en": "Khan Lula Kebab",
+          "weight": "220 гр",
+          "price": 560,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "\"Шыралга\" ассортиси",
+          "name_ru": "Ассорти \"Шыралга\"",
+          "name_en": "\"Shyralga\" Assorted Platter",
+          "weight": "300 гр",
+          "price": 560,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кой этинен стейк",
+          "name_ru": "Стейк из баранины",
+          "name_en": "Lamb steak",
+          "weight": "250 гр",
+          "price": 650,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тандыра какталган козу карышдар",
+          "name_ru": "Грибы в тандыре",
+          "name_en": "Tandoor Roasted Mushrooms",
+          "weight": "200 гр",
+          "price": 250,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Козу кареси",
+          "name_ru": "Каре ягнёнка",
+          "name_en": "Rack of Lamb",
+          "weight": "350 гр",
+          "price": 780,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тандырада какталган Форель",
+          "name_ru": "Форель в тандыре",
+          "name_en": "Tandoor Roasted Trout",
+          "weight": "1.5 кг",
+          "price": 2000,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сёмга стейк",
+          "name_ru": "Стейк из филе сёмги",
+          "name_en": "Salmon fillet steak",
+          "weight": "450 гр",
+          "price": 1100,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Форель стейк",
+          "name_ru": "Стейк из форели",
+          "name_en": "Trout steak",
+          "weight": "300 гр",
+          "price": 750,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Панировкадагы койдун рулькасы",
+          "name_ru": "Баранья рулька в панировке",
+          "name_en": "Breaded Lamb Shank",
+          "weight": "450 гр",
+          "price": 650,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Шорпо",
+      "name_ru": "Супы",
+      "name_en": "Soups",
+      "items": [
+        {
+          "name_ky": "Рамен сыр менен",
+          "name_ru": "Рамен с сыром",
+          "name_en": "Ramen with cheese",
+          "weight": "400 гр",
+          "price": 440,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Рамен тоок менен",
+          "name_ru": "Рамен с курицей",
+          "name_en": "Ramen with chicken",
+          "weight": "400 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Рамен уй эти менен",
+          "name_ru": "Рамен с говядиной",
+          "name_en": "Ramen with beef",
+          "weight": "400 гр",
+          "price": 460,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кытайча шорпо",
+          "name_ru": "Суп по-Китайски",
+          "name_en": "Chinese soup",
+          "weight": "350 гр",
+          "price": 350,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Козу карын менен кою шорпо",
+          "name_ru": "Крем-суп грибной",
+          "name_en": "Mushroom cream soup",
+          "weight": "300 гр",
+          "price": 300,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Брокколи менен пюре шорпо",
+          "name_ru": "Суп-пюре с брокколи",
+          "name_en": "Broccoli cream soup",
+          "weight": "300 гр",
+          "price": 290,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Чечевица шорпо",
+          "name_ru": "Чечевичный суп",
+          "name_en": "Lentil soup",
+          "weight": "300 гр",
+          "price": 290,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "Шорпо, Ужалар",
+      "name_ru": "Шорпо, Ужки",
+      "name_en": "Soups",
+      "items": [
+        {
+          "name_ky": "Мергенчи шорпо",
+          "name_ru": "Мергенчи шорпо",
+          "name_en": "Mergenchi shorpo",
+          "weight": "350 гр",
+          "price": 350,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Том Ям тоок менен",
+          "name_ru": "Том Ям с курицей",
+          "name_en": "Tom Yum with chicken",
+          "weight": "300 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Падыша Ухасы",
+          "name_ru": "Уха по-царски",
+          "name_en": "Royal fish soup",
+          "weight": "300 гр",
+          "price": 410,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Том Ям дениз азыктары м-н",
+          "name_ru": "Том Ям с морепродуктами",
+          "name_en": "Tom Yum with seafood",
+          "weight": "350 гр",
+          "price": 480,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Экинчи тамактар",
+      "name_ru": "Вторые блюда",
+      "name_en": "Main Dishes",
+      "items": [
+        {
+          "name_ky": "Бешбармак",
+          "name_ru": "Бешбармак",
+          "name_en": "Beshbarmak",
+          "weight": "300 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Талас бешбармагы",
+          "name_ru": "Талаский бешбармак",
+          "name_en": "Talas beshbarmak",
+          "weight": "410 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Бешбармак чучук менен",
+          "name_ru": "Бешбармак с чучуком",
+          "name_en": "Beshbarmak with chuchuk sausage",
+          "weight": "410 гр",
+          "price": 580,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Бешбармак",
+      "name_ru": "Бешбармак",
+      "name_en": "Beshbarmak",
+      "items": [
+        {
+          "name_ky": "Нарын бешбармагы",
+          "name_ru": "Нарынский бешбармак",
+          "name_en": "Naryn beshbarmak",
+          "weight": "500 гр",
+          "price": 600,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Өзгөчө бешбармак (4 адамга)",
+          "name_ru": "Особый бешбармак на 4 персон",
+          "name_en": "Special beshbarmak (for 4 persons)",
+          "weight": null,
+          "price": 2720,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Куурдак",
+      "name_ru": "Куурдак",
+      "name_en": "Kuurdak",
+      "items": [
+        {
+          "name_ky": "Кой этинен куурдак",
+          "name_ru": "Куурдак из баранины",
+          "name_en": "Lamb kuurdak",
+          "weight": "450 гр",
+          "price": 590,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Үй этинен куурдак",
+          "name_ru": "Куурдак из говядины",
+          "name_en": "Beef kuurdak",
+          "weight": "450 гр",
+          "price": 530,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Мампар куурдак",
+          "name_ru": "Мампар куурдак",
+          "name_en": "Mampar kuurdak",
+          "weight": "400 гр",
+          "price": 490,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тай куурдагы",
+          "name_ru": "Тай куурдак",
+          "name_en": "Tai kuurdak",
+          "weight": "470 гр",
+          "price": 630,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Коломто куурдак",
+          "name_ru": "Коломто куурдак",
+          "name_en": "Kolomto kuurdak (lamb roast)",
+          "weight": "450 гр",
+          "price": 580,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тоок этинен куурдак",
+          "name_ru": "Куурдак из курицы",
+          "name_en": "Chicken Kuurdak",
+          "weight": "420 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Лагман",
+      "name_ru": "Лагман",
+      "name_en": "Lagman",
+      "items": [
+        {
+          "name_ky": "Босо лагман",
+          "name_ru": "Босо лагман",
+          "name_en": "Boso lagman",
+          "weight": "400 гр",
+          "price": 340,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Босо веган",
+          "name_ru": "Босо веган",
+          "name_en": "Boso vegan",
+          "weight": "350 гр",
+          "price": 280,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Гуйру лагман",
+          "name_ru": "Гуйру лагман",
+          "name_en": "Guiru lagman",
+          "weight": "400 гр",
+          "price": 330,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Гуйру веган",
+          "name_ru": "Гуйру веган",
+          "name_en": "Guiru vegan",
+          "weight": "350 гр",
+          "price": 280,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Кабырга лагман",
+          "name_ru": "Кабырга лагман",
+          "name_en": "Kabyrga Lagman",
+          "weight": "420 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Көмөч",
+      "name_ru": "Кемоч",
+      "name_en": "Kemech",
+      "items": [
+        {
+          "name_ky": "Көмөч эт жашылча менен",
+          "name_ru": "Жаровня с овощами",
+          "name_en": "Beef pan with vegetables",
+          "weight": "300 гр",
+          "price": 420,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Көмөч эт пияз менен",
+          "name_ru": "Жаровня с луком",
+          "name_en": "Beef pan with onions",
+          "weight": "300 гр",
+          "price": 500,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тоок этинен жаровня",
+          "name_ru": "Жаровня из курицы",
+          "name_en": "Chicken Skillet",
+          "weight": "320 гр",
+          "price": 330,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Манты",
+      "name_ru": "Манты",
+      "name_en": "Manti dumplings",
+      "items": [
+        {
+          "name_ky": "Манты",
+          "name_ru": "Манты",
+          "name_en": "Manti dumplings",
+          "weight": null,
+          "price": 320,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Манты ашкабак менен",
+          "name_ru": "Манты с тыквой",
+          "name_en": "Manti with pumpkin",
+          "weight": null,
+          "price": 290,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тай хошаны",
+          "name_ru": "Хошан с чучуком",
+          "name_en": "Khoshan with chuchuk",
+          "weight": null,
+          "price": 150,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Куурулган пельмен",
+          "name_ru": "Пельмени жареные",
+          "name_en": "Fried Pelmeni",
+          "weight": "250 гр",
+          "price": 310,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Эт тамактары",
+      "name_ru": "Мясные блюда",
+      "name_en": "Meat Dishes",
+      "items": [
+        {
+          "name_ky": "Кавказ эт тамагы",
+          "name_ru": "Мясо по-кавказски",
+          "name_en": "Caucasian meat",
+          "weight": "350 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кытайча уй эти",
+          "name_ru": "Мясо по-китайски",
+          "name_en": "Chinese-style beef",
+          "weight": "450 гр",
+          "price": 460,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Французча эт",
+          "name_ru": "Мясо по-французски",
+          "name_en": "French-Style Meat",
+          "weight": "400 гр",
+          "price": 410,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Козу карын кошулган торпок эти",
+          "name_ru": "Телятина с грибами",
+          "name_en": "Veal with Mushrooms",
+          "weight": "350 гр",
+          "price": 410,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Бризоль",
+      "name_ru": "Бризоль",
+      "name_en": "Brizol",
+      "items": [
+        {
+          "name_ky": "Бризоль сыр менен",
+          "name_ru": "Бризоль с сыром",
+          "name_en": "Brizol with cheese",
+          "weight": "360 гр",
+          "price": 450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Бризоль жашылчалар менен",
+          "name_ru": "Бризоль с овощами",
+          "name_en": "Brizol with vegetables",
+          "weight": "350 гр",
+          "price": 420,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Козу карындуу бризоль",
+          "name_ru": "Бризоль с грибами",
+          "name_en": "Mushroom Brizol",
+          "weight": "320 гр",
+          "price": 430,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Тоо куш",
+      "name_ru": "Куриное мясо",
+      "name_en": "Chicken",
+      "items": [
+        {
+          "name_ky": "Куруч менен фрикассе",
+          "name_ru": "Фрикасе с рисом",
+          "name_en": "Chicken Fricassee with Rice",
+          "weight": "350 гр",
+          "price": 360,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тоок эти кычкыл-таттуу соус менен",
+          "name_ru": "Курица в кисло-сладком соусе",
+          "name_en": "Chicken in sweet & sour sauce",
+          "weight": "350 гр",
+          "price": 460,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Лазджи куруч менен",
+          "name_ru": "Лазиджи с рисом",
+          "name_en": "Lazyji with rice",
+          "weight": "360 гр",
+          "price": 350,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Балык",
+      "name_ru": "Рыба",
+      "name_en": "Fish",
+      "items": [
+        {
+          "name_ky": "Фри менен куурулган балык",
+          "name_ru": "Рыба жареная с фри",
+          "name_en": "Fried Fish with French Fries",
+          "weight": "420 гр",
+          "price": 610,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кычкыл-таттуу соустагы балык",
+          "name_ru": "Рыба в кисло-сладком соусе",
+          "name_en": "Sweet and Sour Fish",
+          "weight": "350 гр",
+          "price": 520,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Сыр кошулган форель филеси",
+          "name_ru": "Филе форели под сыром",
+          "name_en": "Trout Fillet with Cheese",
+          "weight": "400 гр",
+          "price": 560,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Пасталар",
+      "name_ru": "Пасты",
+      "name_en": "Pasta",
+      "items": [
+        {
+          "name_ky": "Фетучини тоок эти м-н",
+          "name_ru": "Фетучини с курицей",
+          "name_en": "Fettuccine with chicken",
+          "weight": null,
+          "price": 490,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Паста «Болоньезе»",
+          "name_ru": "Паста «Болоньезе»",
+          "name_en": "Pasta Bolognese",
+          "weight": null,
+          "price": 480,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Креветка кошулган фетучини",
+          "name_ru": "Фетучини с креветками",
+          "name_en": "Shrimp Fettuccine",
+          "weight": "350 гр",
+          "price": 520,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Фетучини сёмга менен",
+          "name_ru": "Фетучини с сёмгой",
+          "name_en": "Fettuccine with salmon",
+          "weight": null,
+          "price": 510,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Жапон роллдору",
+      "name_ru": "Японские роллы",
+      "name_en": "Japanese Rolls",
+      "items": [
+        {
+          "name_ky": "Филадельфия с семгой",
+          "name_ru": "Филадельфия с семгой",
+          "name_en": "Philadelphia with Salmon",
+          "weight": "8 шт",
+          "price": 410,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Филадельфия с угрём",
+          "name_ru": "Филадельфия с угрём",
+          "name_en": "Philadelphia with Eel",
+          "weight": "8 шт",
+          "price": 430,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Калифорния с кунжутом",
+          "name_ru": "Калифорния с кунжутом",
+          "name_en": "California with Sesame",
+          "weight": "8 шт",
+          "price": 320,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Калифорния с масаго",
+          "name_ru": "Калифорния с масаго",
+          "name_en": "California with Masago",
+          "weight": "8 шт",
+          "price": 360,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Овощной ролл",
+          "name_ru": "Овощной ролл",
+          "name_en": "Vegetable Roll",
+          "weight": "7 шт",
+          "price": 220,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Тёплый ролл с угрём",
+          "name_ru": "Тёплый ролл с угрём",
+          "name_en": "Warm Roll with Eel",
+          "weight": "8 шт",
+          "price": 380,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Ролл сеттери",
+      "name_ru": "Сеты из роллов",
+      "name_en": "Roll Sets",
+      "items": [
+        {
+          "name_ky": "“Аралаш” Сети",
+          "name_ru": "“Аралаш” Сети",
+          "name_en": "Aralash Set (Mixed Set)",
+          "weight": "31 шт",
+          "price": 1250,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Сахара Сети",
+          "name_ru": "Сахара Сети",
+          "name_en": "Sahara set",
+          "weight": "32 шт",
+          "price": 1450,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Комуз Сети",
+          "name_ru": "Комуз Сети",
+          "name_en": "Komuz set",
+          "weight": "64 шт",
+          "price": 2550,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Комболор",
+      "name_ru": "Комбы",
+      "name_en": "Combos",
+      "items": [
+        {
+          "name_ky": "Балдар Комбосу",
+          "name_ru": "Детское Комбо",
+          "name_en": "Kids Combo",
+          "weight": "5 адамга",
+          "price": 1100,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Достор Комбосу",
+          "name_ru": "Комбо Друзей",
+          "name_en": "Friends Combo",
+          "weight": "6 адамга",
+          "price": 1800,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Үй-бүлөө Комбосу",
+          "name_ru": "Семейное Комбо",
+          "name_en": "Family Combo",
+          "weight": "10 адамга",
+          "price": 2850,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Гарнирлер",
+      "name_ru": "Гарниры",
+      "name_en": "Side Dishes",
+      "items": [
+        {
+          "name_ky": "Куруч",
+          "name_ru": "Рис",
+          "name_en": "Rice",
+          "weight": "170 гр",
+          "price": 100,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Гриль жашылчалар",
+          "name_ru": "Овощи на гриле",
+          "name_en": "Grilled vegetables",
+          "weight": "200 гр",
+          "price": 250,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Крокеттер",
+          "name_ru": "Крокеты",
+          "name_en": "Croquettes",
+          "weight": null,
+          "price": 180,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Кыштак картошкасы",
+          "name_ru": "Картофель по-деревенский",
+          "name_en": "Country-style potatoes",
+          "weight": null,
+          "price": 160,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Картошка менен пюре",
+          "name_ru": "Картофельное пюре",
+          "name_en": "Mashed potatoes",
+          "weight": null,
+          "price": 100,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Картошка фри",
+          "name_ru": "Картофель фри",
+          "name_en": "French fries",
+          "weight": null,
+          "price": 180,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Наггеттер",
+          "name_ru": "Наггетсы",
+          "name_en": "Nuggets",
+          "weight": "7 шт",
+          "price": 200,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "Соуслар",
+      "name_ru": "Соусы",
+      "name_en": "Sauces",
+      "items": [
+        {
+          "name_ky": "Сырный соус",
+          "name_ru": "Сырный соус",
+          "name_en": "Cheese sauce",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Айоли",
+          "name_ru": "Айоли",
+          "name_en": "Aioli",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Барбекю",
+          "name_ru": "Барбекю",
+          "name_en": "Barbecue",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Тар-тар",
+          "name_ru": "Тар-тар",
+          "name_en": "Tartar sauce",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Чили",
+          "name_ru": "Чили",
+          "name_en": "Chili sauce",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сальса",
+          "name_ru": "Сальса",
+          "name_en": "Salsa",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Песто",
+          "name_ru": "Песто",
+          "name_en": "Pesto",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Сливочный",
+          "name_ru": "Сливочный",
+          "name_en": "Cream sauce",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Кетчунез",
+          "name_ru": "Кетчунез",
+          "name_en": "Ketchunez",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Майонез",
+          "name_ru": "Майонез",
+          "name_en": "Mayonnaise",
+          "weight": "50 гр",
+          "price": 30,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Кетчуп",
+          "name_ru": "Кетчуп",
+          "name_en": "Ketchup",
+          "weight": "50 гр",
+          "price": 30,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Деми глясс",
+          "name_ru": "Деми глясс",
+          "name_en": "Demi-glace",
+          "weight": "50 гр",
+          "price": 60,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "Компанияга тамактар",
+      "name_ru": "Блюда на компанию",
+      "name_en": "Sharing dishes",
+      "items": [
+        {
+          "name_ky": "Хан палоо",
+          "name_ru": "Хан плов",
+          "name_en": "Khan plov",
+          "weight": "1 кг",
+          "price": 2750,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Бай куурдак (6 адамга)",
+          "name_ru": "Бай куурдак на 6 персон",
+          "name_en": "Bai kuurdak (for 6 persons)",
+          "weight": null,
+          "price": 3800,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Дымдама (5 адамга)",
+          "name_ru": "Дымдама на 5 персон",
+          "name_en": "Dymdama stew (for 5 persons)",
+          "weight": null,
+          "price": 1950,
+          "currency": "с",
+          "has_photo": false
+        }
+      ]
+    },
+    {
+      "name_ky": "ТАНДЫР ШИШКЕБЕКТЕР",
+      "name_ru": "ШАШЛЫКИ НА ТАНДЫРЕ",
+      "name_en": "SASHLIKS FROM TANDOOR",
+      "items": [
+        {
+          "name_ky": "Кой этинен шишкебек",
+          "name_ru": "Шашлык из баранины",
+          "name_en": "Lamb shashlik",
+          "weight": "200 гр",
+          "price": 530,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Аралаш шишкебек",
+          "name_ru": "Шашлык ассорти",
+          "name_en": "Mix shashlik",
+          "weight": "200 гр",
+          "price": 460,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Шашлык",
+      "name_ru": "Шашлык",
+      "name_en": "Sashlik",
+      "items": [
+        {
+          "name_ky": "Тоок канатчалары",
+          "name_ru": "Куриные крылышки",
+          "name_en": "Chicken wing",
+          "weight": "200 гр",
+          "price": 380,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "\"Сынган Кылыч\" шишкебеги",
+          "name_ru": "Шашлык \"Сынган Кылыч\"",
+          "name_en": "Sashlik \"Syngan Kylych\"",
+          "weight": "280 гр",
+          "price": 550,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Шишкебек сеттери",
+      "name_ru": "Шашлычные сеты",
+      "name_en": "Shashlyk sets",
+      "items": [
+        {
+          "name_ky": "“Комуз” сетти (5 адамга)",
+          "name_ru": "Сет “Комуз” (на 5 персон)",
+          "name_en": "“Komuz” set (for 5 persons)",
+          "weight": "1.5 кг",
+          "price": 3000,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Сет №1 (6 адамга)",
+          "name_ru": "Сет №1 (на 6 персон)",
+          "name_en": "Set #1 (for 6 persons)",
+          "weight": "2 кг",
+          "price": 3300,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    },
+    {
+      "name_ky": "Десерткер",
+      "name_ru": "Десерты",
+      "name_en": "Desserts",
+      "items": [
+        {
+          "name_ky": "Этно балмуздак",
+          "name_ru": "Этно мороженое",
+          "name_en": "Ethno ice cream",
+          "weight": "180 гр",
+          "price": 270,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Шоколаддагы талкан",
+          "name_ru": "Талкан в шоколаде",
+          "name_en": "Talkan in chocolate",
+          "weight": "3 шт",
+          "price": 270,
+          "currency": "с",
+          "has_photo": false
+        },
+        {
+          "name_ky": "Медовик торту",
+          "name_ru": "Торт Медовик",
+          "name_en": "Honey cake Medovik",
+          "weight": "1 шт",
+          "price": 320,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Этно сникерс",
+          "name_ru": "Этно сникерс",
+          "name_en": "Ethno “Snickers”",
+          "weight": "1 шт",
+          "price": 290,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Вкус Тёмной Ночи",
+          "name_ru": "Вкус Тёмной Ночи",
+          "name_en": "“Dark Night” dessert",
+          "weight": "2 шт",
+          "price": 350,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Кулпунай «Баунти»",
+          "name_ru": "Клубничный «Баунти»",
+          "name_en": "Strawberry “Bounty”",
+          "weight": "1 шт",
+          "price": 360,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Чизкейк “Нью Йорк”",
+          "name_ru": "Чизкейк “Нью Йорк”",
+          "name_en": "“New York” Cheesecake",
+          "weight": "1 шт",
+          "price": 350,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Торт “Три шоколада”",
+          "name_ru": "Торт “Три шоколада”",
+          "name_en": "“Three Chocolates” Cake",
+          "weight": "1 шт",
+          "price": 360,
+          "currency": "с",
+          "has_photo": true
+        },
+        {
+          "name_ky": "Чизкейк “Сан Себастьян”",
+          "name_ru": "Чизкейк “Сан Себастьян”",
+          "name_en": "San Sebastian Cheesecake",
+          "weight": "1 шт",
+          "price": 380,
+          "currency": "с",
+          "has_photo": true
+        }
+      ]
+    }
+  ]
+}
