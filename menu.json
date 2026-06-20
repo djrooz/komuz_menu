@@ -1,4 +1,4 @@
-﻿{
+{
   "restaurant": "Комуз",
   "total_items": 172,
   "categories": [
@@ -1553,10 +1553,10 @@
         },
         {
           "name_ky": "“Комуз” сетти (5 адамга)",
-          “name_ru”: “Сет “Комуз” (на 5 персон)”,
-          “name_en”: “”Komuz” set (for 5 persons)”,
-          “weight”: “1.5 кг”,
-          “price”: 3200,
+          "name_ru": "Сет “Комуз” (на 5 персон)",
+          "name_en": "”Komuz” set (for 5 persons)",
+          "weight": "1.5 кг",
+          "price": 3200,
           "currency": "с",
           "has_photo": true,
           "description_ky": "Сынган кылыч, Хан шишкебек, кой этинин сулпу, канаттар, грилде бышкан жашылчалар, айылча картошка, соус",
